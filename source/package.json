@@ -1,0 +1,10 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "esbuild folio.js --bundle --minify --outfile=../site.js"
+  },
+  "dependencies": {
+    "three": "0.174.0",
+    "esbuild": "0.28.2"
+  }
+}

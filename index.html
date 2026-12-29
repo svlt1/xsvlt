@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>xsvlt — разработчик</title>
+<meta name="description" content="Боты для Telegram и Discord, сайты и автоматизация работы с документами. Связаться в Telegram — @xsvlt.">
+<meta name="theme-color" content="#101211">
+<link rel="icon" type="image/svg+xml" href="./assets/star.svg">
+<link rel="stylesheet" href="./style.css">
+<script defer src="./site.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs>
+<path id="star" d="M32 0 Q33 29 64 32 Q33 34 32 64 Q30 34 0 32 Q30 29 32 0"/>
+<g id="flower" fill="currentColor"><path id="spoke" d="M26 0H38L35 32 38 64H26L29 32Z"/><use href="#spoke" transform="rotate(45 32 32)"/><use href="#spoke" transform="rotate(90 32 32)"/><use href="#spoke" transform="rotate(135 32 32)"/></g>
+<path id="tg" d="M21.8 3.2c.6-.24 1.1.23.9 1.29L19.6 20c-.15.87-.8 1.12-1.6.68l-6.04-4.45-2.94 2.85c-.34.34-.72.53-1.2.53l.45-6.32L19.55 5.8c.49-.45-.14-.6-.75-.24L5.08 14.2.97 12.91c-.94-.28-.94-.95.18-1.38z"/>
+</defs></svg>
+<main class="shell">
+<nav aria-label="Разделы">
+ <a href="#home" data-page="home" aria-current="page"><svg viewBox="0 0 64 64" aria-hidden="true"><use href="#flower"/></svg>Главная</a>
+ <a href="#about" data-page="about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17 1q.3 6 6 7-5.7 1-6 7-1-6-6-7 5-1 6-7ZM9 3a10 10 0 1 0 12 13A9 9 0 0 1 9 3Z"/></svg>Обо мне</a>
+ <a href="#projects" data-page="projects"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 11 6-11 6L1 8zm-9 9 9 5 9-5 2 1-11 6-11-6zm0 4 9 5 9-5 2 1-11 6-11-6z"/></svg>Проекты</a>
+ <a href="https://t.me/xsvlt" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><use href="#tg"/></svg>Telegram</a>
+</nav>
+<div class="hero" id="hero" data-scene="desk">
+ <div class="art" id="art">
+  <div class="poster" aria-hidden="true"></div>
+  <canvas id="model" aria-label="3D-портрет за ноутбуком" role="img"></canvas>
+ </div>
+ <div class="stars" aria-hidden="true">
+ <svg viewBox="0 0 1000 390" preserveAspectRatio="none">
+ <use href="#star" transform="translate(57 63) scale(.5)"/><use href="#star" transform="translate(95 49) scale(.19)"/>
+ <use href="#star" transform="translate(469 301) scale(.29)"/><use href="#star" transform="translate(491 287) scale(.12)"/>
+ <use href="#star" transform="translate(928 318) scale(.32)"/>
+ </svg></div>
+ <div class="signature">
+  <div class="word">
+   <svg class="orbit" viewBox="0 0 500 265" aria-hidden="true">
+    <g transform="rotate(-16 250 134)" fill="none" stroke="currentColor" stroke-width=".92">
+      <ellipse cx="250" cy="134" rx="233" ry="78"/><ellipse cx="249" cy="132" rx="222" ry="81" transform="rotate(-3 249 132)" opacity=".42"/>
+    </g>
+    <use href="#star" transform="translate(411 19) scale(.9)"/><use href="#star" transform="translate(395 11) scale(.35)"/>
+    <use href="#star" transform="translate(37 185) scale(.61)"/><circle cx="323" cy="39" r="3.5"/>
+   </svg>
+   <h1>xsvlt</h1>
+  </div>
+  <span>разработчик</span>
+ </div>
+ <div class="texture" aria-hidden="true"></div>
+</div>
+<div class="content" aria-live="polite">
+ <section id="home">
+  <div class="col"><h2>Разработка</h2><p>Создаю сайты и ботов для Telegram и Discord. Пишу инструменты для работы с документами — от сбора данных до заполнения шаблонов.</p><p class="note">В разработке использую Codex и другие ИИ‑сервисы с платными подписками.</p></div>
+  <div class="col contact"><h2>Связаться</h2><div class="handle"><a href="https://t.me/xsvlt" target="_blank" rel="noopener noreferrer">@xsvlt</a><button type="button" class="copy" id="copy" aria-label="Скопировать ник" title="Скопировать ник"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="8" y="8" width="12" height="13" rx="2"/><path d="M15.5 5V4a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v10a2 2 0 0 0 2 2h.5"/></svg></button></div><p class="note" id="copied">Telegram</p><p class="brief">Напиши, что нужно сделать и в какие сроки.</p></div>
+ </section>
+ <section id="about" hidden>
+  <div class="col"><h2>Раньше</h2><p>Больше года вёл Telegram-канал с подборками одежды. Собрал аудиторию в 6&nbsp;000 подписчиков и зарабатывал на рекламе. Со временем выгорел и продал канал.</p></div>
+  <div class="col"><h2>Сейчас</h2><p>Занимаюсь веб-разработкой и автоматизацией. В свободное время изучаю ИИ. Мне интересно, как устроены языковые модели и как применять их в своих проектах.</p><p class="note">Хочу стать AI-инженером.</p></div>
+ </section>
+ <section id="projects" hidden>
+  <div class="col"><h2>Проекты</h2><p>Пока пусто. Скоро здесь появятся первые работы.</p><p class="note">В каждом проекте покажу задачу, решение и результат.</p></div>
+  <div class="col contact"><h2>Обсудить проект</h2><a class="handle" href="https://t.me/xsvlt" target="_blank" rel="noopener noreferrer">@xsvlt</a><p class="note">Telegram</p></div>
+ </section>
+ <div class="divider" aria-hidden="true"><svg viewBox="0 0 64 64"><use href="#flower"/></svg></div>
+</div>
+<footer>
+ <div class="credits">© xsvlt <span class="code" aria-hidden="true"></span><span id="year"></span></div>
+ <div class="player">
+  <button type="button" id="pause" aria-label="Пауза" title="Пауза"><svg width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path class="stop" d="M3 2h3v12H3zm7 0h3v12h-3z"/><path class="go" d="M3 1l11 7-11 7z"/></svg></button>
+  <button type="button" id="swap" title="Сменить сцену"><svg width="20" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><path d="m2 7 10-5 10 5-10 5zM2 12l10 5 10-5M2 17l10 5 10-5"/></svg>Сменить сцену</button>
+ </div>
+</footer>
+</main>
+</body></html>
